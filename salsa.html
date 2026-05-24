@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salsa Caleña — Explora Valle del Cauca</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
+<nav>
+  <a href="index.html" class="nav-logo">Explora Valle</a>
+  <ul class="nav-menu" id="nav-menu">
+    <li><a href="index.html"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="lang-es">Inicio</span><span class="lang-en">Home</span></a></li>
+    <li><a href="lugares.html"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="lang-es">Lugares</span><span class="lang-en">Places</span></a></li>
+    <li><a href="gastronomia.html"><svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg><span class="lang-es">Gastronomía</span><span class="lang-en">Food</span></a></li>
+    <li><a href="cultura.html" class="active"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span class="lang-es">Cultura</span><span class="lang-en">Culture</span></a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-btn" id="lang-btn" onclick="toggleLang()" style="font-size:12px;font-weight:700;font-family:var(--font-body)">EN</button>
+    <button class="nav-btn" id="theme-btn" onclick="toggleTheme()"></button>
+    <button class="nav-btn nav-hamburger" onclick="toggleMenu()"><svg viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  </div>
+</nav>
+<div class="page-header">
+  <div class="breadcrumb">
+    <a href="index.html" class="lang-es">Inicio</a><a href="index.html" class="lang-en">Home</a>
+    <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    <a href="cultura.html" class="lang-es">Cultura</a><a href="cultura.html" class="lang-en">Culture</a>
+    <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    <span>Salsa</span>
+  </div>
+  <h1 class="lang-es">La <em>Salsa</em> Caleña</h1>
+  <h1 class="lang-en">Caleña <em>Salsa</em></h1>
+  <p class="lang-es">La salsa caleña no es solo un baile, es el alma de Cali. Un estilo único reconocido en el mundo entero que nació en los barrios populares y hoy se practica en los cinco continentes.</p>
+  <p class="lang-en">Caleña salsa is not just a dance, it is the soul of Cali. A unique style recognized worldwide that was born in popular neighborhoods and is now practiced on all five continents.</p>
+</div>
+<div class="subsection-nav">
+  <a href="cultura.html"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span class="lang-es">General</span><span class="lang-en">Overview</span></a>
+  <a href="salsa.html" class="active"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg><span>Salsa</span></a>
+  <a href="tradiciones.html"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg><span class="lang-es">Tradiciones</span><span class="lang-en">Traditions</span></a>
+</div>
+<article class="article">
+  <h2 class="lang-es">Historia de la salsa en Cali</h2><h2 class="lang-en">History of salsa in Cali</h2>
+  <p class="lang-es">La salsa llegó a Cali en la década de 1950 a través de los puertos del Pacífico y las comunidades afrocolombianas que habitaban los barrios populares del Distrito de Aguablanca y Juanchito. Desde entonces, los caleños se apropiaron de este ritmo caribeño y lo transformaron radicalmente: ralentizaron el tempo, enfatizaron el trabajo de pies y desarrollaron un estilo propio que hoy es reconocido internacionalmente como la "salsa caleña" o "salsa estilo Cali".</p>
+  <p class="en lang-en">Salsa arrived in Cali in the 1950s through Pacific ports and Afro-Colombian communities inhabiting the popular neighborhoods of Distrito de Aguablanca and Juanchito. Since then, Caleños appropriated this Caribbean rhythm and radically transformed it: they slowed the tempo, emphasized footwork and developed their own style now internationally recognized as "caleña salsa" or "Cali style salsa".</p>
+  <img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?w=1024" alt="Feria de Cali salsa" loading="lazy">
+  <p class="img-caption lang-es">Presentación de salsa durante la Feria de Cali — Fuente: Wikimedia Commons</p>
+  <p class="img-caption lang-en">Salsa performance during the Cali Fair — Source: Wikimedia Commons</p>
+  <h2 class="lang-es">El estilo caleño: ¿qué lo hace único?</h2><h2 class="lang-en">The Cali style: what makes it unique?</h2>
+  <p class="lang-es">A diferencia de otros estilos de salsa como el neoyorquino o el puertorriqueño, la salsa caleña se caracteriza por un trabajo de pies extremadamente rápido y preciso, movimientos de cadera sutiles en comparación, y la ausencia casi total de pasos adelante-atrás. Los bailarines caleños se mueven predominantemente en el lugar, con giros vertiginosos y juegos de pies que requieren años de práctica para dominarse. El tiempo musical que se marca es "en el dos", a diferencia del "en el uno" más común en otros estilos.</p>
+  <p class="en lang-en">Unlike other salsa styles such as New York or Puerto Rican, caleña salsa is characterized by extremely fast and precise footwork, subtle hip movements by comparison, and almost total absence of forward-backward steps. Caleño dancers move predominantly in place, with dizzying spins and footwork that takes years of practice to master. The musical timing marked is "on the two," unlike the more common "on the one" in other styles.</p>
+  <blockquote>
+    <span class="lang-es">"En Cali no aprendes salsa en una academia, la salsa se aprende en la calle, en las fiestas, mirando a los mayores bailar desde que eres un niño." — Maestro salsero, Barrio Siloé, 2024</span>
+    <span class="lang-en">"In Cali you don't learn salsa at an academy, salsa is learned on the street, at parties, watching the elders dance since you were a child." — Salsa master, Barrio Siloé, 2024</span>
+  </blockquote>
+  <h2 class="lang-es">Dónde vivir la salsa en Cali</h2><h2 class="lang-en">Where to experience salsa in Cali</h2>
+  <div class="info-grid">
+    <div class="info-box"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      <h4 class="lang-es">Juanchito</h4><h4 class="lang-en">Juanchito</h4>
+      <p class="lang-es">El barrio de la salsa por excelencia. Sus salsotecas abren hasta el amanecer todos los fines de semana.</p>
+      <p class="lang-en">The salsa neighborhood par excellence. Its salsotecas open until dawn every weekend.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+      <h4 class="lang-es">Tin Tin Deo</h4><h4 class="lang-en">Tin Tin Deo</h4>
+      <p class="lang-es">Salsoteca histórica en el centro de Cali. Templo de la salsa vieja y el son cubano clásico.</p>
+      <p class="lang-en">Historic salsoteca in central Cali. Temple of old salsa and classic Cuban son.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg>
+      <h4 class="lang-es">Zaperoco</h4><h4 class="lang-en">Zaperoco</h4>
+      <p class="lang-es">Bar-salsoteca icónico del Barrio Granada. Ambiente íntimo y música en vivo los jueves.</p>
+      <p class="lang-en">Iconic bar-salsoteca in Granada neighborhood. Intimate atmosphere and live music on Thursdays.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+      <h4 class="lang-es">Feria de Cali</h4><h4 class="lang-en">Cali Fair</h4>
+      <p class="lang-es">Del 25 al 30 de diciembre. El evento más importante de la salsa caleña en el mundo.</p>
+      <p class="lang-en">December 25-30. The most important caleña salsa event in the world.</p>
+    </div>
+  </div>
+  <div class="citation-box">
+    <h4>Fuentes / Sources</h4>
+    <p>OpenAI. (2025). <em>ChatGPT</em> (GPT-4o) [Large language model]. Texto generado con asistencia de IA y revisado por el autor. https://chat.openai.com</p>
+    <p>Corporación Feria de Cali - CORFECALI. (2024). <em>La salsa caleña: patrimonio cultural.</em> https://www.corfecali.com.co</p>
+    <p>UNESCO. (2022). <em>Salsa caleña, patrimonio cultural inmaterial.</em> https://ich.unesco.org</p>
+  </div>
+</article>
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><div class="logo">Explora Valle</div><p class="lang-es">Guía turística digital del Valle del Cauca.</p><p class="lang-en">Digital tourism guide for Valle del Cauca.</p></div>
+    <div class="footer-col"><h5 class="lang-es">Lugares</h5><h5 class="lang-en">Places</h5><a href="lugares.html" class="lang-es">General</a><a href="lugares.html" class="lang-en">Overview</a><a href="naturaleza.html" class="lang-es">Naturaleza</a><a href="naturaleza.html" class="lang-en">Nature</a><a href="historicos.html" class="lang-es">Históricos</a><a href="historicos.html" class="lang-en">Historic</a></div>
+    <div class="footer-col"><h5 class="lang-es">Gastronomía</h5><h5 class="lang-en">Food</h5><a href="gastronomia.html" class="lang-es">General</a><a href="gastronomia.html" class="lang-en">Overview</a><a href="comida-tipica.html" class="lang-es">Comida típica</a><a href="comida-tipica.html" class="lang-en">Typical food</a><a href="restaurantes.html" class="lang-es">Restaurantes</a><a href="restaurantes.html" class="lang-en">Restaurants</a></div>
+    <div class="footer-col"><h5 class="lang-es">Cultura</h5><h5 class="lang-en">Culture</h5><a href="cultura.html" class="lang-es">General</a><a href="cultura.html" class="lang-en">Overview</a><a href="salsa.html">Salsa</a><a href="tradiciones.html" class="lang-es">Tradiciones</a><a href="tradiciones.html" class="lang-en">Traditions</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 Jeremy Alejandro Balanta Corrales — UNAD</p><p class="lang-es">Proyecto multimedia · Valle del Cauca</p><p class="lang-en">Multimedia project · Valle del Cauca</p></div>
+</footer>
+<script src="main.js"></script>
+</body></html>

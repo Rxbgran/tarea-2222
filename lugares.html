@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lugares Turísticos — Explora Valle del Cauca</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
+<nav>
+  <a href="index.html" class="nav-logo">Explora Valle</a>
+  <ul class="nav-menu" id="nav-menu">
+    <li><a href="index.html"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="lang-es">Inicio</span><span class="lang-en">Home</span></a></li>
+    <li><a href="lugares.html" class="active"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="lang-es">Lugares</span><span class="lang-en">Places</span></a></li>
+    <li><a href="gastronomia.html"><svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg><span class="lang-es">Gastronomía</span><span class="lang-en">Food</span></a></li>
+    <li><a href="cultura.html"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span class="lang-es">Cultura</span><span class="lang-en">Culture</span></a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-btn" id="lang-btn" onclick="toggleLang()" style="font-size:12px;font-weight:700;font-family:var(--font-body)">EN</button>
+    <button class="nav-btn" id="theme-btn" onclick="toggleTheme()"></button>
+    <button class="nav-btn nav-hamburger" onclick="toggleMenu()"><svg viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="breadcrumb">
+    <a href="index.html" class="lang-es">Inicio</a><a href="index.html" class="lang-en">Home</a>
+    <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    <span class="lang-es">Lugares Turísticos</span><span class="lang-en">Tourist Attractions</span>
+  </div>
+  <h1 class="lang-es">Lugares <em>Turísticos</em></h1>
+  <h1 class="lang-en">Tourist <em>Attractions</em></h1>
+  <p class="lang-es">Descubre los destinos más impresionantes del Valle del Cauca: parques naturales, monumentos históricos y paisajes únicos que te dejarán sin aliento.</p>
+  <p class="lang-en">Discover the most impressive destinations in Valle del Cauca: natural parks, historic monuments and unique landscapes that will leave you breathless.</p>
+</div>
+
+<div class="subsection-nav">
+  <a href="lugares.html" class="active"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="lang-es">General</span><span class="lang-en">Overview</span></a>
+  <a href="naturaleza.html"><svg viewBox="0 0 24 24"><path d="M3 18l3-6 3 3 3-6 3 6h3"/><path d="M21 21H3"/></svg><span class="lang-es">Naturaleza</span><span class="lang-en">Nature</span></a>
+  <a href="historicos.html"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><span class="lang-es">Sitios Históricos</span><span class="lang-en">Historic Sites</span></a>
+</div>
+
+<div class="section reveal">
+  <div class="section-label"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="lang-es">Panorama general</span><span class="lang-en">Overview</span></div>
+  <h2 class="lang-es">El Valle desde las alturas</h2>
+  <h2 class="lang-en">Valle from the heights</h2>
+  <p class="section-intro lang-es">El Valle del Cauca cuenta con una variedad de atractivos turísticos que van desde ecosistemas naturales protegidos hasta centros históricos coloniales. Con más de 42 municipios, cada rincón del departamento guarda una historia y una belleza propias.</p>
+  <p class="section-intro lang-en">Valle del Cauca has a variety of tourist attractions ranging from protected natural ecosystems to colonial historic centers. With more than 42 municipalities, every corner of the department holds its own history and beauty.</p>
+
+  <div class="grid-3">
+    <a href="naturaleza.html" class="card reveal">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800" alt="Farallones de Cali" class="card-img" loading="lazy">
+        <span class="card-badge lang-es">Naturaleza</span><span class="card-badge lang-en">Nature</span>
+      </div>
+      <div class="card-body">
+        <h3 class="lang-es">Farallones de Cali</h3><h3 class="lang-en">Farallones de Cali</h3>
+        <p class="lang-es">Parque Nacional Natural con más de 2.000 especies. El pulmón verde de Cali y uno de los ecosistemas más biodiversos del país.</p>
+        <p class="lang-en">National Natural Park with more than 2,000 species. The green lung of Cali and one of the most biodiverse ecosystems in the country.</p>
+        <span class="card-link lang-es">Ver más <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        <span class="card-link lang-en">See more <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </div>
+    </a>
+    <a href="naturaleza.html" class="card reveal">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800" alt="Río Pance" class="card-img" loading="lazy">
+        <span class="card-badge lang-es">Naturaleza</span><span class="card-badge lang-en">Nature</span>
+      </div>
+      <div class="card-body">
+        <h3>Río Pance</h3>
+        <p class="lang-es">Paraíso natural a las afueras de Cali. Sus aguas cristalinas y ambiente tranquilo lo convierten en el escape perfecto para familias y viajeros.</p>
+        <p class="lang-en">Natural paradise on the outskirts of Cali. Its crystal-clear waters and peaceful atmosphere make it the perfect escape for families and travelers.</p>
+        <span class="card-link lang-es">Ver más <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        <span class="card-link lang-en">See more <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </div>
+    </a>
+    <a href="historicos.html" class="card reveal">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=800" alt="La Ermita" class="card-img" loading="lazy">
+        <span class="card-badge lang-es">Histórico</span><span class="card-badge lang-en">Historic</span>
+      </div>
+      <div class="card-body">
+        <h3 class="lang-es">La Ermita</h3><h3 class="lang-en">La Ermita Church</h3>
+        <p class="lang-es">Joya gótica del siglo XX y símbolo indiscutible de la arquitectura caleña. Su imponente fachada blanca domina el paisaje urbano a orillas del río Cali.</p>
+        <p class="lang-en">Gothic jewel from the 20th century and undisputed symbol of Cali's architecture. Its imposing white facade dominates the urban landscape along the Cali River.</p>
+        <span class="card-link lang-es">Ver más <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        <span class="card-link lang-en">See more <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </div>
+    </a>
+    <a href="historicos.html" class="card reveal">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800" alt="Cristo Rey" class="card-img" loading="lazy">
+        <span class="card-badge lang-es">Icónico</span><span class="card-badge lang-en">Iconic</span>
+      </div>
+      <div class="card-body">
+        <h3>Cristo Rey</h3>
+        <p class="lang-es">Monumento de 26 metros que domina los cerros de Cali con vistas panorámicas de 360°. Uno de los símbolos más reconocidos del Valle del Cauca.</p>
+        <p class="lang-en">26-meter monument dominating Cali's hills with 360° panoramic views. One of the most recognized symbols of Valle del Cauca.</p>
+        <span class="card-link lang-es">Ver más <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        <span class="card-link lang-en">See more <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </div>
+    </a>
+    <a href="historicos.html" class="card reveal">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800" alt="Plaza Caicedo" class="card-img" loading="lazy">
+        <span class="card-badge lang-es">Histórico</span><span class="card-badge lang-en">Historic</span>
+      </div>
+      <div class="card-body">
+        <h3 class="lang-es">Plaza de Caicedo</h3><h3 class="lang-en">Caicedo Square</h3>
+        <p class="lang-es">El corazón histórico de Cali. Rodeada de edificios coloniales, esta plaza es el punto de encuentro de la vida social y cultural caleña desde la Colonia.</p>
+        <p class="lang-en">The historic heart of Cali. Surrounded by colonial buildings, this square has been Cali's social and cultural meeting point since the colonial era.</p>
+        <span class="card-link lang-es">Ver más <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        <span class="card-link lang-en">See more <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </div>
+    </a>
+    <a href="naturaleza.html" class="card reveal">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?w=800" alt="Lago Calima" class="card-img" loading="lazy">
+        <span class="card-badge lang-es">Naturaleza</span><span class="card-badge lang-en">Nature</span>
+      </div>
+      <div class="card-body">
+        <h3 class="lang-es">Lago Calima</h3><h3 class="lang-en">Lake Calima</h3>
+        <p class="lang-es">Embalse ideal para deportes náuticos y aventura. Sus aguas azules y vientos constantes lo hacen popular entre los amantes del windsurf y kiteboard.</p>
+        <p class="lang-en">Ideal reservoir for water sports and adventure. Its blue waters and constant winds make it popular among windsurfing and kiteboarding enthusiasts.</p>
+        <span class="card-link lang-es">Ver más <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        <span class="card-link lang-en">See more <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </div>
+    </a>
+  </div>
+</div>
+
+<div class="section-alt"><div class="section reveal">
+  <div class="section-label"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span class="lang-es">Información práctica</span><span class="lang-en">Practical info</span></div>
+  <h2 class="lang-es">¿Cómo llegar y moverse?</h2>
+  <h2 class="lang-en">How to get there and get around?</h2>
+  <div class="info-grid">
+    <div class="info-box"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.36 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.47 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l1.32-1.32a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <h4 class="lang-es">Aeropuerto</h4><h4 class="lang-en">Airport</h4>
+      <p class="lang-es">El Aeropuerto Alfonso Bonilla Aragón conecta Cali con las principales ciudades del país y destinos internacionales.</p>
+      <p class="lang-en">Alfonso Bonilla Aragón Airport connects Cali with major cities and international destinations.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+      <h4 class="lang-es">Transporte terrestre</h4><h4 class="lang-en">Ground transport</h4>
+      <p class="lang-es">La Terminal de Transporte de Cali conecta el departamento con todo Colombia. Buses, taxis y MIO dentro de la ciudad.</p>
+      <p class="lang-en">Cali's Bus Terminal connects the department with all of Colombia. Buses, taxis and MIO within the city.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      <h4 class="lang-es">Clima</h4><h4 class="lang-en">Weather</h4>
+      <p class="lang-es">Temperatura promedio de 24°C durante todo el año. Mejor época para visitar: diciembre a marzo.</p>
+      <p class="lang-en">Average temperature of 24°C year-round. Best time to visit: December to March.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      <h4 class="lang-es">Guías turísticos</h4><h4 class="lang-en">Tour guides</h4>
+      <p class="lang-es">Guías certificados disponibles en la Plaza de Caicedo y el Aeropuerto. Recorridos en español e inglés.</p>
+      <p class="lang-en">Certified guides available at Plaza de Caicedo and the Airport. Tours in Spanish and English.</p>
+    </div>
+  </div>
+</div></div>
+
+<div class="section">
+  <div class="citation-box reveal">
+    <h4>Fuentes / Sources</h4>
+    <p>OpenAI. (2025). <em>ChatGPT</em> (GPT-4o) [Large language model]. Texto generado con asistencia de IA y revisado por el autor. https://chat.openai.com</p>
+    <p>Parques Nacionales Naturales de Colombia. (2024). <em>PNN Farallones de Cali.</em> https://www.parquesnacionales.gov.co</p>
+    <p>Alcaldía de Santiago de Cali. (2024). <em>Guía turística de Cali.</em> https://www.cali.gov.co</p>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><div class="logo">Explora Valle</div><p class="lang-es">Guía turística digital del Valle del Cauca.</p><p class="lang-en">Digital tourism guide for Valle del Cauca.</p></div>
+    <div class="footer-col"><h5 class="lang-es">Lugares</h5><h5 class="lang-en">Places</h5><a href="lugares.html" class="lang-es">General</a><a href="lugares.html" class="lang-en">Overview</a><a href="naturaleza.html" class="lang-es">Naturaleza</a><a href="naturaleza.html" class="lang-en">Nature</a><a href="historicos.html" class="lang-es">Históricos</a><a href="historicos.html" class="lang-en">Historic</a></div>
+    <div class="footer-col"><h5 class="lang-es">Gastronomía</h5><h5 class="lang-en">Food</h5><a href="gastronomia.html" class="lang-es">General</a><a href="gastronomia.html" class="lang-en">Overview</a><a href="comida-tipica.html" class="lang-es">Comida típica</a><a href="comida-tipica.html" class="lang-en">Typical food</a><a href="restaurantes.html" class="lang-es">Restaurantes</a><a href="restaurantes.html" class="lang-en">Restaurants</a></div>
+    <div class="footer-col"><h5 class="lang-es">Cultura</h5><h5 class="lang-en">Culture</h5><a href="cultura.html" class="lang-es">General</a><a href="cultura.html" class="lang-en">Overview</a><a href="salsa.html">Salsa</a><a href="tradiciones.html" class="lang-es">Tradiciones</a><a href="tradiciones.html" class="lang-en">Traditions</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 Jeremy Alejandro Balanta Corrales — UNAD</p><p class="lang-es">Proyecto multimedia · Valle del Cauca</p><p class="lang-en">Multimedia project · Valle del Cauca</p></div>
+</footer>
+<script src="main.js"></script>
+</body></html>

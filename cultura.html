@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cultura — Explora Valle del Cauca</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
+<nav>
+  <a href="index.html" class="nav-logo">Explora Valle</a>
+  <ul class="nav-menu" id="nav-menu">
+    <li><a href="index.html"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="lang-es">Inicio</span><span class="lang-en">Home</span></a></li>
+    <li><a href="lugares.html"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="lang-es">Lugares</span><span class="lang-en">Places</span></a></li>
+    <li><a href="gastronomia.html"><svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg><span class="lang-es">Gastronomía</span><span class="lang-en">Food</span></a></li>
+    <li><a href="cultura.html" class="active"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span class="lang-es">Cultura</span><span class="lang-en">Culture</span></a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-btn" id="lang-btn" onclick="toggleLang()" style="font-size:12px;font-weight:700;font-family:var(--font-body)">EN</button>
+    <button class="nav-btn" id="theme-btn" onclick="toggleTheme()"></button>
+    <button class="nav-btn nav-hamburger" onclick="toggleMenu()"><svg viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  </div>
+</nav>
+<div class="page-header">
+  <div class="breadcrumb">
+    <a href="index.html" class="lang-es">Inicio</a><a href="index.html" class="lang-en">Home</a>
+    <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    <span class="lang-es">Cultura</span><span class="lang-en">Culture</span>
+  </div>
+  <h1 class="lang-es">Cultura y <em>Tradición</em></h1>
+  <h1 class="lang-en">Culture and <em>Tradition</em></h1>
+  <p class="lang-es">El Valle del Cauca es cuna de una identidad cultural vibrante y diversa. La salsa, las fiestas populares, las artesanías y las tradiciones afrodescendientes e indígenas forman un tejido cultural único en Colombia.</p>
+  <p class="lang-en">Valle del Cauca is the cradle of a vibrant and diverse cultural identity. Salsa, popular festivals, crafts and Afro-descendant and indigenous traditions form a unique cultural fabric in Colombia.</p>
+</div>
+<div class="subsection-nav">
+  <a href="cultura.html" class="active"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span class="lang-es">General</span><span class="lang-en">Overview</span></a>
+  <a href="salsa.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg><span>Salsa</span></a>
+  <a href="tradiciones.html"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg><span class="lang-es">Tradiciones</span><span class="lang-en">Traditions</span></a>
+</div>
+<div class="section reveal">
+  <div class="section-label"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span class="lang-es">Identidad cultural</span><span class="lang-en">Cultural identity</span></div>
+  <h2 class="lang-es">Una cultura que baila, canta y celebra</h2>
+  <h2 class="lang-en">A culture that dances, sings and celebrates</h2>
+  <p class="section-intro lang-es">La identidad cultural del Valle del Cauca es inseparable de su alegría: la gente del Valle celebra la vida con música, baile, arte y festividades que atraen visitantes de todo el mundo.</p>
+  <p class="section-intro lang-en">Valle del Cauca's cultural identity is inseparable from its joy: the people of Valle celebrate life with music, dance, art and festivities that attract visitors from around the world.</p>
+  <div class="grid-3">
+    <a href="salsa.html" class="card reveal">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?w=800" alt="Feria de Cali" class="card-img" loading="lazy">
+        <span class="card-badge lang-es">Evento anual</span><span class="card-badge lang-en">Annual event</span>
+      </div>
+      <div class="card-body">
+        <h3 class="lang-es">Feria de Cali</h3><h3 class="lang-en">Cali Fair</h3>
+        <p class="lang-es">El evento cultural más importante del Valle del Cauca. Cada diciembre, Cali vibra con desfiles, conciertos de salsa y la energía inconfundible de su gente.</p>
+        <p class="lang-en">Valle del Cauca's most important cultural event. Every December, Cali vibrates with parades, salsa concerts and the unmistakable energy of its people.</p>
+        <span class="card-link lang-es">Saber más <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        <span class="card-link lang-en">Learn more <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </div>
+    </a>
+    <a href="salsa.html" class="card reveal">
+      <div class="card-img-wrap" style="background:var(--border);display:flex;align-items:center;justify-content:center;">
+        <svg viewBox="0 0 24 24" width="72" height="72" stroke="var(--gold)" fill="none" stroke-width="1"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      </div>
+      <div class="card-body">
+        <h3 class="lang-es">La Salsa Caleña</h3><h3 class="lang-en">Caleña Salsa</h3>
+        <p class="lang-es">Cali es la capital mundial de la salsa. El estilo caleño es único: pasos rápidos, pies ágiles y una elegancia que se aprende en los barrios desde la infancia.</p>
+        <p class="lang-en">Cali is the world capital of salsa. The Caleño style is unique: quick steps, agile feet and an elegance learned in neighborhoods from childhood.</p>
+        <span class="card-link lang-es">Saber más <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        <span class="card-link lang-en">Learn more <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </div>
+    </a>
+    <a href="tradiciones.html" class="card reveal">
+      <div class="card-img-wrap" style="background:var(--border);display:flex;align-items:center;justify-content:center;">
+        <svg viewBox="0 0 24 24" width="72" height="72" stroke="var(--gold)" fill="none" stroke-width="1"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </div>
+      <div class="card-body">
+        <h3 class="lang-es">Artesanías y Tradiciones</h3><h3 class="lang-en">Crafts & Traditions</h3>
+        <p class="lang-es">Los artesanos del Valle crean piezas únicas en tejido, cerámica y madera que reflejan siglos de herencia cultural indígena y afrodescendiente.</p>
+        <p class="lang-en">Valle's artisans create unique pieces in weaving, ceramics and wood that reflect centuries of indigenous and Afro-descendant cultural heritage.</p>
+        <span class="card-link lang-es">Saber más <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        <span class="card-link lang-en">Learn more <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </div>
+    </a>
+  </div>
+</div>
+<div class="section-alt"><div class="section reveal">
+  <div class="section-label"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg><span class="lang-es">Datos culturales</span><span class="lang-en">Cultural facts</span></div>
+  <h2 class="lang-es">El Valle en cifras culturales</h2>
+  <h2 class="lang-en">Valle in cultural figures</h2>
+  <div class="stats">
+    <div class="stat"><div class="stat-num">1</div><div class="stat-label lang-es">Capital mundial de la salsa</div><div class="stat-label lang-en">World salsa capital</div></div>
+    <div class="stat"><div class="stat-num">70+</div><div class="stat-label lang-es">Años de la Feria de Cali</div><div class="stat-label lang-en">Years of Cali Fair</div></div>
+    <div class="stat"><div class="stat-num">500+</div><div class="stat-label lang-es">Escuelas de salsa en Cali</div><div class="stat-label lang-en">Salsa schools in Cali</div></div>
+    <div class="stat"><div class="stat-num">30+</div><div class="stat-label lang-es">Grupos de danza reconocidos</div><div class="stat-label lang-en">Recognized dance groups</div></div>
+  </div>
+</div></div>
+<div class="section"><div class="citation-box reveal">
+  <h4>Fuentes / Sources</h4>
+  <p>OpenAI. (2025). <em>ChatGPT</em> (GPT-4o) [Large language model]. Texto generado con asistencia de IA y revisado por el autor. https://chat.openai.com</p>
+  <p>Corporación Feria de Cali - CORFECALI. (2024). <em>Historia de la Feria de Cali.</em> https://www.corfecali.com.co</p>
+  <p>Ministerio de Cultura de Colombia. (2024). <em>Patrimonio cultural inmaterial del Valle del Cauca.</em> https://www.mincultura.gov.co</p>
+</div></div>
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><div class="logo">Explora Valle</div><p class="lang-es">Guía turística digital del Valle del Cauca.</p><p class="lang-en">Digital tourism guide for Valle del Cauca.</p></div>
+    <div class="footer-col"><h5 class="lang-es">Lugares</h5><h5 class="lang-en">Places</h5><a href="lugares.html" class="lang-es">General</a><a href="lugares.html" class="lang-en">Overview</a><a href="naturaleza.html" class="lang-es">Naturaleza</a><a href="naturaleza.html" class="lang-en">Nature</a><a href="historicos.html" class="lang-es">Históricos</a><a href="historicos.html" class="lang-en">Historic</a></div>
+    <div class="footer-col"><h5 class="lang-es">Gastronomía</h5><h5 class="lang-en">Food</h5><a href="gastronomia.html" class="lang-es">General</a><a href="gastronomia.html" class="lang-en">Overview</a><a href="comida-tipica.html" class="lang-es">Comida típica</a><a href="comida-tipica.html" class="lang-en">Typical food</a><a href="restaurantes.html" class="lang-es">Restaurantes</a><a href="restaurantes.html" class="lang-en">Restaurants</a></div>
+    <div class="footer-col"><h5 class="lang-es">Cultura</h5><h5 class="lang-en">Culture</h5><a href="cultura.html" class="lang-es">General</a><a href="cultura.html" class="lang-en">Overview</a><a href="salsa.html">Salsa</a><a href="tradiciones.html" class="lang-es">Tradiciones</a><a href="tradiciones.html" class="lang-en">Traditions</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 Jeremy Alejandro Balanta Corrales — UNAD</p><p class="lang-es">Proyecto multimedia · Valle del Cauca</p><p class="lang-en">Multimedia project · Valle del Cauca</p></div>
+</footer>
+<script src="main.js"></script>
+</body></html>

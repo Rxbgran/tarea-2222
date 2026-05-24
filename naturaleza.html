@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naturaleza — Lugares — Explora Valle del Cauca</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
+<nav>
+  <a href="index.html" class="nav-logo">Explora Valle</a>
+  <ul class="nav-menu" id="nav-menu">
+    <li><a href="index.html"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="lang-es">Inicio</span><span class="lang-en">Home</span></a></li>
+    <li><a href="lugares.html" class="active"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="lang-es">Lugares</span><span class="lang-en">Places</span></a></li>
+    <li><a href="gastronomia.html"><svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg><span class="lang-es">Gastronomía</span><span class="lang-en">Food</span></a></li>
+    <li><a href="cultura.html"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span class="lang-es">Cultura</span><span class="lang-en">Culture</span></a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-btn" id="lang-btn" onclick="toggleLang()" style="font-size:12px;font-weight:700;font-family:var(--font-body)">EN</button>
+    <button class="nav-btn" id="theme-btn" onclick="toggleTheme()"></button>
+    <button class="nav-btn nav-hamburger" onclick="toggleMenu()"><svg viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="breadcrumb">
+    <a href="index.html" class="lang-es">Inicio</a><a href="index.html" class="lang-en">Home</a>
+    <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    <a href="lugares.html" class="lang-es">Lugares</a><a href="lugares.html" class="lang-en">Places</a>
+    <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    <span class="lang-es">Naturaleza</span><span class="lang-en">Nature</span>
+  </div>
+  <h1 class="lang-es">Naturaleza del <em>Valle</em></h1>
+  <h1 class="lang-en"><em>Nature</em> of Valle</h1>
+  <p class="lang-es">El Valle del Cauca alberga ecosistemas extraordinarios: desde páramos hasta bosques tropicales. Sus parques y reservas naturales son destinos de clase mundial para el ecoturismo.</p>
+  <p class="lang-en">Valle del Cauca is home to extraordinary ecosystems: from high-altitude moorlands to tropical forests. Its parks and natural reserves are world-class ecotourism destinations.</p>
+</div>
+
+<div class="subsection-nav">
+  <a href="lugares.html"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="lang-es">General</span><span class="lang-en">Overview</span></a>
+  <a href="naturaleza.html" class="active"><svg viewBox="0 0 24 24"><path d="M3 18l3-6 3 3 3-6 3 6h3"/><path d="M21 21H3"/></svg><span class="lang-es">Naturaleza</span><span class="lang-en">Nature</span></a>
+  <a href="historicos.html"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><span class="lang-es">Sitios Históricos</span><span class="lang-en">Historic Sites</span></a>
+</div>
+
+<article class="article">
+
+  <h2 class="lang-es">Parque Nacional Natural Farallones de Cali</h2>
+  <h2 class="lang-en">Farallones de Cali National Natural Park</h2>
+
+  <p class="lang-es">Los Farallones de Cali constituyen uno de los parques nacionales más importantes de Colombia. Con una extensión de 150.000 hectáreas, este macizo montañoso alberga una biodiversidad extraordinaria que incluye más de 700 especies de aves, 80 especies de mamíferos y miles de plantas endémicas. El parque actúa como regulador hídrico de toda la región, siendo la fuente de agua de los ríos que abastecen a Cali y sus municipios vecinos.</p>
+  <p class="en lang-en">The Farallones de Cali constitute one of Colombia's most important national parks. Spanning 150,000 hectares, this mountain massif hosts extraordinary biodiversity including more than 700 bird species, 80 mammal species and thousands of endemic plants. The park acts as a water regulator for the entire region, being the source of rivers that supply Cali and neighboring municipalities.</p>
+
+  <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1024" alt="Farallones de Cali" loading="lazy">
+  <p class="img-caption lang-es">Vista del macizo de los Farallones de Cali — Fuente: Wikimedia Commons</p>
+  <p class="img-caption lang-en">View of the Farallones de Cali massif — Source: Wikimedia Commons</p>
+
+  <p class="lang-es">El acceso al parque se realiza principalmente desde el corregimiento de La Elvira, a unos 45 km de Cali. Los senderos habilitados permiten recorridos de diferente dificultad, desde caminatas familiares hasta expediciones de varios días para montañistas experimentados. La altura máxima del parque supera los 4.200 metros sobre el nivel del mar, lo que permite observar ecosistemas únicos de páramo.</p>
+  <p class="en lang-en">The park is accessed mainly from the La Elvira district, about 45 km from Cali. Established trails allow hikes of varying difficulty, from family walks to multi-day expeditions for experienced mountaineers. The park's maximum altitude exceeds 4,200 meters above sea level, allowing observation of unique páramo ecosystems.</p>
+
+  <blockquote>
+    <span class="lang-es">"Los Farallones son el pulmón verde de Cali y uno de los tesoros naturales más importantes de Colombia. Cada sendero es una ventana a un mundo que debemos proteger." — Guía certificado, 2024</span>
+    <span class="lang-en">"The Farallones are the green lungs of Cali and one of Colombia's most important natural treasures. Every trail is a window to a world we must protect." — Certified guide, 2024</span>
+  </blockquote>
+
+  <div class="info-grid">
+    <div class="info-box"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      <h4 class="lang-es">Horario</h4><h4 class="lang-en">Schedule</h4>
+      <p class="lang-es">Lunes a domingo 6:00 am – 4:00 pm. Se requiere registro previo.</p>
+      <p class="lang-en">Monday to Sunday 6:00 am – 4:00 pm. Prior registration required.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      <h4 class="lang-es">Entrada</h4><h4 class="lang-en">Entry fee</h4>
+      <p class="lang-es">Nacionales: $14.000 COP. Extranjeros: $56.000 COP. Menores de 12: gratis.</p>
+      <p class="lang-en">Nationals: $14,000 COP. Foreigners: $56,000 COP. Under 12: free.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <h4 class="lang-es">Cómo llegar</h4><h4 class="lang-en">How to get there</h4>
+      <p class="lang-es">Desde Cali: 45 km por la vía a Buenaventura. Transporte privado recomendado.</p>
+      <p class="lang-en">From Cali: 45 km via the Buenaventura road. Private transport recommended.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <h4 class="lang-es">Recomendado para</h4><h4 class="lang-en">Recommended for</h4>
+      <p class="lang-es">Senderismo, observación de aves, fotografía de naturaleza, camping.</p>
+      <p class="lang-en">Hiking, birdwatching, nature photography, camping.</p>
+    </div>
+  </div>
+
+  <h2 class="lang-es">Río Pance</h2>
+  <h2 class="lang-en">Pance River</h2>
+
+  <p class="lang-es">El Río Pance es sin duda el destino natural más popular entre los caleños. Ubicado en el extremo sur de la ciudad, a solo 20 minutos del centro, este río de aguas cristalinas y frescas ofrece un espacio de recreación y descanso sin igual. Sus orillas están bordeadas de guaduales y árboles de gran tamaño que crean un ambiente fresco y sombreado ideal para escapar del calor urbano.</p>
+  <p class="en lang-en">The Pance River is undoubtedly the most popular natural destination among Cali residents. Located at the southern edge of the city, just 20 minutes from downtown, this river with crystal-clear, fresh waters offers an unparalleled recreation and relaxation space. Its banks are lined with bamboo groves and large trees that create a cool, shaded environment ideal for escaping the urban heat.</p>
+
+  <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1024" alt="Río Pance Cali" loading="lazy">
+  <p class="img-caption lang-es">El Río Pance, refugio natural de Cali — Fuente: Wikimedia Commons</p>
+  <p class="img-caption lang-en">The Pance River, Cali's natural refuge — Source: Wikimedia Commons</p>
+
+  <p class="lang-es">Los fines de semana, el río se convierte en el punto de encuentro de familias, grupos de amigos y turistas que buscan disfrutar de sus pozos naturales, realizar caminatas por el bosque o simplemente descansar a la orilla del agua. La zona cuenta con varios restaurantes y kioscos que ofrecen comida típica valluna, especialmente el tradicional sancocho de gallina.</p>
+  <p class="en lang-en">On weekends, the river becomes a gathering point for families, friend groups and tourists seeking to enjoy its natural pools, hike through the forest or simply relax by the water. The area features several restaurants and kiosks offering typical Valluno food, especially the traditional chicken sancocho.</p>
+
+  <h2 class="lang-es">Lago Calima</h2>
+  <h2 class="lang-en">Lake Calima</h2>
+
+  <p class="lang-es">El Lago Calima, también conocido como Embalse Calima, es uno de los mejores destinos para la práctica de deportes náuticos en Colombia. Sus aguas azules y los vientos fuertes que caracterizan la zona lo han convertido en un destino de referencia internacional para el windsurf y el kitesurf. El embalse se ubica en el municipio de Darién, a unos 80 km de Cali, en medio de una impresionante topografía de montañas verdes.</p>
+  <p class="en lang-en">Lake Calima, also known as Calima Reservoir, is one of Colombia's best destinations for water sports. Its blue waters and the strong winds that characterize the area have made it an international reference destination for windsurfing and kitesurfing. The reservoir is located in the municipality of Darién, about 80 km from Cali, amidst impressive topography of green mountains.</p>
+
+  <div class="citation-box">
+    <h4>Fuentes / Sources</h4>
+    <p>OpenAI. (2025). <em>ChatGPT</em> (GPT-4o) [Large language model]. Texto generado con asistencia de IA y revisado por el autor. https://chat.openai.com</p>
+    <p>Parques Nacionales Naturales de Colombia. (2024). <em>PNN Farallones de Cali.</em> https://www.parquesnacionales.gov.co</p>
+    <p>Wikimedia Commons. (2024). <em>Imágenes de licencia libre.</em> https://commons.wikimedia.org</p>
+  </div>
+</article>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><div class="logo">Explora Valle</div><p class="lang-es">Guía turística digital del Valle del Cauca.</p><p class="lang-en">Digital tourism guide for Valle del Cauca.</p></div>
+    <div class="footer-col"><h5 class="lang-es">Lugares</h5><h5 class="lang-en">Places</h5><a href="lugares.html" class="lang-es">General</a><a href="lugares.html" class="lang-en">Overview</a><a href="naturaleza.html" class="lang-es">Naturaleza</a><a href="naturaleza.html" class="lang-en">Nature</a><a href="historicos.html" class="lang-es">Históricos</a><a href="historicos.html" class="lang-en">Historic</a></div>
+    <div class="footer-col"><h5 class="lang-es">Gastronomía</h5><h5 class="lang-en">Food</h5><a href="gastronomia.html" class="lang-es">General</a><a href="gastronomia.html" class="lang-en">Overview</a><a href="comida-tipica.html" class="lang-es">Comida típica</a><a href="comida-tipica.html" class="lang-en">Typical food</a><a href="restaurantes.html" class="lang-es">Restaurantes</a><a href="restaurantes.html" class="lang-en">Restaurants</a></div>
+    <div class="footer-col"><h5 class="lang-es">Cultura</h5><h5 class="lang-en">Culture</h5><a href="cultura.html" class="lang-es">General</a><a href="cultura.html" class="lang-en">Overview</a><a href="salsa.html">Salsa</a><a href="tradiciones.html" class="lang-es">Tradiciones</a><a href="tradiciones.html" class="lang-en">Traditions</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 Jeremy Alejandro Balanta Corrales — UNAD</p><p class="lang-es">Proyecto multimedia · Valle del Cauca</p><p class="lang-en">Multimedia project · Valle del Cauca</p></div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

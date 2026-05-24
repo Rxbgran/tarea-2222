@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurantes — Explora Valle del Cauca</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
+<nav>
+  <a href="index.html" class="nav-logo">Explora Valle</a>
+  <ul class="nav-menu" id="nav-menu">
+    <li><a href="index.html"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="lang-es">Inicio</span><span class="lang-en">Home</span></a></li>
+    <li><a href="lugares.html"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="lang-es">Lugares</span><span class="lang-en">Places</span></a></li>
+    <li><a href="gastronomia.html" class="active"><svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg><span class="lang-es">Gastronomía</span><span class="lang-en">Food</span></a></li>
+    <li><a href="cultura.html"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span class="lang-es">Cultura</span><span class="lang-en">Culture</span></a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-btn" id="lang-btn" onclick="toggleLang()" style="font-size:12px;font-weight:700;font-family:var(--font-body)">EN</button>
+    <button class="nav-btn" id="theme-btn" onclick="toggleTheme()"></button>
+    <button class="nav-btn nav-hamburger" onclick="toggleMenu()"><svg viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  </div>
+</nav>
+<div class="page-header">
+  <div class="breadcrumb">
+    <a href="index.html" class="lang-es">Inicio</a><a href="index.html" class="lang-en">Home</a>
+    <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    <a href="gastronomia.html" class="lang-es">Gastronomía</a><a href="gastronomia.html" class="lang-en">Food</a>
+    <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    <span class="lang-es">Restaurantes</span><span class="lang-en">Restaurants</span>
+  </div>
+  <h1 class="lang-es"><em>Restaurantes</em> del Valle</h1>
+  <h1 class="lang-en">Valle's <em>Restaurants</em></h1>
+  <p class="lang-es">De las fondas populares a los restaurantes de autor, Cali y el Valle del Cauca ofrecen una escena culinaria vibrante para todos los gustos y presupuestos.</p>
+  <p class="lang-en">From popular fondas to signature restaurants, Cali and Valle del Cauca offer a vibrant culinary scene for all tastes and budgets.</p>
+</div>
+<div class="subsection-nav">
+  <a href="gastronomia.html"><svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/></svg><span class="lang-es">General</span><span class="lang-en">Overview</span></a>
+  <a href="comida-tipica.html"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg><span class="lang-es">Comida Típica</span><span class="lang-en">Typical Food</span></a>
+  <a href="restaurantes.html" class="active"><svg viewBox="0 0 24 24"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg><span class="lang-es">Restaurantes</span><span class="lang-en">Restaurants</span></a>
+</div>
+<div class="section reveal">
+  <div class="section-label"><svg viewBox="0 0 24 24"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg><span class="lang-es">Dónde comer</span><span class="lang-en">Where to eat</span></div>
+  <h2 class="lang-es">La escena gastronómica de Cali</h2>
+  <h2 class="lang-en">Cali's gastronomic scene</h2>
+  <p class="section-intro lang-es">Cali cuenta con una oferta gastronómica muy variada: desde los mercados populares donde se come en mesas de madera bajo techo de zinc, hasta restaurantes de alta cocina que reinterpretan la tradición valluna con técnicas internacionales.</p>
+  <p class="section-intro lang-en">Cali has a very varied gastronomic offer: from popular markets where you eat at wooden tables under zinc roofs, to high-cuisine restaurants that reinterpret Valluno tradition with international techniques.</p>
+  <div class="grid-2">
+    <div class="card reveal">
+      <div class="card-body" style="padding:28px;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
+          <svg viewBox="0 0 24 24" width="32" height="32" stroke="var(--gold)" fill="none" stroke-width="1.5"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+          <div><h3 class="lang-es" style="margin:0;">Restaurante El Rancho</h3><h3 class="lang-en" style="margin:0;">El Rancho Restaurant</h3><span style="font-size:12px;color:var(--gold)">★★★★★ · Cocina valluna</span></div>
+        </div>
+        <p class="lang-es">Referente de la cocina valluna tradicional en Cali. Su sancocho de gallina y bandeja paisa son reconocidos como de los mejores de la ciudad. Ambiente familiar y auténtico, con decoración campesina y música de fondo.</p>
+        <p class="lang-en">A reference for traditional Valluno cuisine in Cali. Its chicken sancocho and bandeja paisa are recognized as among the city's best. Family-friendly and authentic atmosphere with country decor and background music.</p>
+        <p style="font-size:13px;color:var(--text2);margin-top:10px;" class="lang-es"><strong style="color:var(--text)">Dirección:</strong> Av. 6N #23-45, Cali &nbsp;|&nbsp; <strong style="color:var(--text)">Horario:</strong> Lun–Dom 11am–9pm</p>
+        <p style="font-size:13px;color:var(--text2);margin-top:10px;" class="lang-en"><strong style="color:var(--text)">Address:</strong> Av. 6N #23-45, Cali &nbsp;|&nbsp; <strong style="color:var(--text)">Hours:</strong> Mon–Sun 11am–9pm</p>
+      </div>
+    </div>
+    <div class="card reveal">
+      <div class="card-body" style="padding:28px;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
+          <svg viewBox="0 0 24 24" width="32" height="32" stroke="var(--gold)" fill="none" stroke-width="1.5"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+          <div><h3 style="margin:0;">Mercado Galería Alameda</h3><span style="font-size:12px;color:var(--gold)">★★★★☆ · Mercado popular</span></div>
+        </div>
+        <p class="lang-es">El corazón gastronómico popular de Cali. Más de 100 puestos de comida ofrecen desde empanadas y cholados hasta jugos naturales de frutas exóticas y platos típicos completos. La experiencia más auténtica de la cocina callejera caleña.</p>
+        <p class="lang-en">The popular gastronomic heart of Cali. More than 100 food stalls offer everything from empanadas and cholados to natural exotic fruit juices and complete typical dishes. The most authentic experience of Cali street food.</p>
+        <p style="font-size:13px;color:var(--text2);margin-top:10px;" class="lang-es"><strong style="color:var(--text)">Dirección:</strong> Calle 8 #26-60, Cali &nbsp;|&nbsp; <strong style="color:var(--text)">Horario:</strong> Lun–Sáb 6am–6pm</p>
+        <p style="font-size:13px;color:var(--text2);margin-top:10px;" class="lang-en"><strong style="color:var(--text)">Address:</strong> Calle 8 #26-60, Cali &nbsp;|&nbsp; <strong style="color:var(--text)">Hours:</strong> Mon–Sat 6am–6pm</p>
+      </div>
+    </div>
+    <div class="card reveal">
+      <div class="card-body" style="padding:28px;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
+          <svg viewBox="0 0 24 24" width="32" height="32" stroke="var(--gold)" fill="none" stroke-width="1.5"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+          <div><h3 class="lang-es" style="margin:0;">La Casona del Pance</h3><h3 class="lang-en" style="margin:0;">La Casona del Pance</h3><span style="font-size:12px;color:var(--gold)">★★★★★ · Cocina típica</span></div>
+        </div>
+        <p class="lang-es">Ubicado a orillas del Río Pance, este restaurante ofrece la experiencia completa del turismo gastronómico valluno: buena comida, naturaleza y música en vivo los fines de semana. Especialidad en sancocho y mariscos del Pacífico.</p>
+        <p class="lang-en">Located on the banks of the Pance River, this restaurant offers the complete Valluno gastronomic tourism experience: good food, nature and live music on weekends. Specializes in sancocho and Pacific seafood.</p>
+        <p style="font-size:13px;color:var(--text2);margin-top:10px;" class="lang-es"><strong style="color:var(--text)">Dirección:</strong> Vía al Pance km 3, Cali &nbsp;|&nbsp; <strong style="color:var(--text)">Horario:</strong> Sáb–Dom 10am–7pm</p>
+        <p style="font-size:13px;color:var(--text2);margin-top:10px;" class="lang-en"><strong style="color:var(--text)">Address:</strong> Vía al Pance km 3, Cali &nbsp;|&nbsp; <strong style="color:var(--text)">Hours:</strong> Sat–Sun 10am–7pm</p>
+      </div>
+    </div>
+    <div class="card reveal">
+      <div class="card-body" style="padding:28px;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
+          <svg viewBox="0 0 24 24" width="32" height="32" stroke="var(--gold)" fill="none" stroke-width="1.5"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+          <div><h3 class="lang-es" style="margin:0;">Fondas de la Calle 44</h3><h3 class="lang-en" style="margin:0;">Calle 44 Fondas</h3><span style="font-size:12px;color:var(--gold)">★★★★☆ · Tradición popular</span></div>
+        </div>
+        <p class="lang-es">La Calle 44 de Cali es famosa por sus fondas tradicionales que sirven sancocho caliente desde las 5am. Un ritual caleño que mezcla trasnochadores y madrugadores en torno al sabor más reconfortante de la ciudad.</p>
+        <p class="lang-en">Cali's Calle 44 is famous for its traditional fondas serving hot sancocho from 5am. A Caleño ritual mixing night owls and early risers around the city's most comforting flavor.</p>
+        <p style="font-size:13px;color:var(--text2);margin-top:10px;" class="lang-es"><strong style="color:var(--text)">Dirección:</strong> Calle 44, San Fernando, Cali &nbsp;|&nbsp; <strong style="color:var(--text)">Horario:</strong> 5am–12pm</p>
+        <p style="font-size:13px;color:var(--text2);margin-top:10px;" class="lang-en"><strong style="color:var(--text)">Address:</strong> Calle 44, San Fernando, Cali &nbsp;|&nbsp; <strong style="color:var(--text)">Hours:</strong> 5am–12pm</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="section"><div class="citation-box reveal">
+  <h4>Fuentes / Sources</h4>
+  <p>OpenAI. (2025). <em>ChatGPT</em> (GPT-4o) [Large language model]. Texto generado con asistencia de IA y revisado por el autor. https://chat.openai.com</p>
+  <p>Alcaldía de Santiago de Cali. (2024). <em>Guía gastronómica de Cali.</em> https://www.cali.gov.co</p>
+</div></div>
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><div class="logo">Explora Valle</div><p class="lang-es">Guía turística digital del Valle del Cauca.</p><p class="lang-en">Digital tourism guide for Valle del Cauca.</p></div>
+    <div class="footer-col"><h5 class="lang-es">Lugares</h5><h5 class="lang-en">Places</h5><a href="lugares.html" class="lang-es">General</a><a href="lugares.html" class="lang-en">Overview</a><a href="naturaleza.html" class="lang-es">Naturaleza</a><a href="naturaleza.html" class="lang-en">Nature</a><a href="historicos.html" class="lang-es">Históricos</a><a href="historicos.html" class="lang-en">Historic</a></div>
+    <div class="footer-col"><h5 class="lang-es">Gastronomía</h5><h5 class="lang-en">Food</h5><a href="gastronomia.html" class="lang-es">General</a><a href="gastronomia.html" class="lang-en">Overview</a><a href="comida-tipica.html" class="lang-es">Comida típica</a><a href="comida-tipica.html" class="lang-en">Typical food</a><a href="restaurantes.html" class="lang-es">Restaurantes</a><a href="restaurantes.html" class="lang-en">Restaurants</a></div>
+    <div class="footer-col"><h5 class="lang-es">Cultura</h5><h5 class="lang-en">Culture</h5><a href="cultura.html" class="lang-es">General</a><a href="cultura.html" class="lang-en">Overview</a><a href="salsa.html">Salsa</a><a href="tradiciones.html" class="lang-es">Tradiciones</a><a href="tradiciones.html" class="lang-en">Traditions</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 Jeremy Alejandro Balanta Corrales — UNAD</p><p class="lang-es">Proyecto multimedia · Valle del Cauca</p><p class="lang-en">Multimedia project · Valle del Cauca</p></div>
+</footer>
+<script src="main.js"></script>
+</body></html>

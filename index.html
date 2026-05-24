@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explora Valle del Cauca — Inicio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba">
+  <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<nav>
+  <a href="index.html" class="nav-logo">Explora Valle</a>
+  <ul class="nav-menu" id="nav-menu">
+    <li><a href="index.html" class="active">
+      <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span class="lang-es">Inicio</span><span class="lang-en">Home</span>
+    </a></li>
+    <li><a href="lugares.html">
+      <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span class="lang-es">Lugares</span><span class="lang-en">Places</span>
+    </a></li>
+    <li><a href="gastronomia.html">
+      <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+      <span class="lang-es">Gastronomía</span><span class="lang-en">Food</span>
+    </a></li>
+    <li><a href="cultura.html">
+      <svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      <span class="lang-es">Cultura</span><span class="lang-en">Culture</span>
+    </a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-btn" id="lang-btn" onclick="toggleLang()" title="Cambiar idioma" style="font-size:12px;font-weight:700;font-family:var(--font-body)">EN</button>
+    <button class="nav-btn" id="theme-btn" onclick="toggleTheme()" title="Cambiar tema"></button>
+    <button class="nav-btn nav-hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <svg viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1583997052103-b4a1cb974ce5?w=1280')"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="lang-es">Valle del Cauca · Colombia</span>
+      <span class="lang-en">Valle del Cauca · Colombia</span>
+    </div>
+    <h1>
+      <span class="lang-es">Descubre el <em>Valle</em></span>
+      <span class="lang-en">Discover the <em>Valle</em></span>
+    </h1>
+    <p class="hero-sub lang-es">
+      Naturaleza exuberante, gastronomía única y la capital mundial de la salsa. Una experiencia que transforma.
+    </p>
+    <p class="hero-sub lang-en">
+      Lush nature, unique cuisine and the world capital of salsa dancing. An experience that transforms.
+    </p>
+    <div class="hero-btns">
+      <a href="lugares.html" class="btn btn-gold">
+        <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" fill="none" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span class="lang-es">Explorar lugares</span><span class="lang-en">Explore places</span>
+      </a>
+      <a href="cultura.html" class="btn btn-outline">
+        <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" fill="none" stroke-width="2.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        <span class="lang-es">Cultura y tradición</span><span class="lang-en">Culture & tradition</span>
+      </a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span class="lang-es">Descubrir</span><span class="lang-en">Scroll</span>
+    <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+  </div>
+</header>
+
+<!-- STATS -->
+<div style="background:var(--bg2); border-bottom:1px solid var(--border);">
+  <div class="stats reveal" style="max-width:1200px;margin:0 auto;padding:0 48px;">
+    <div class="stat">
+      <div class="stat-num">42</div>
+      <div class="stat-label lang-es">Municipios</div>
+      <div class="stat-label lang-en">Municipalities</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">4.7M</div>
+      <div class="stat-label lang-es">Habitantes</div>
+      <div class="stat-label lang-en">Inhabitants</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">#1</div>
+      <div class="stat-label lang-es">Capital mundial de la salsa</div>
+      <div class="stat-label lang-en">World capital of salsa</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">500k+</div>
+      <div class="stat-label lang-es">Turistas al año</div>
+      <div class="stat-label lang-en">Tourists per year</div>
+    </div>
+  </div>
+</div>
+
+<!-- INTRO -->
+<div class="section reveal">
+  <div class="section-label">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+    <span class="lang-es">Sobre el Valle</span><span class="lang-en">About Valle</span>
+  </div>
+  <h2 class="lang-es">Un departamento lleno de vida</h2>
+  <h2 class="lang-en">A region full of life</h2>
+  <p class="section-intro lang-es">El Valle del Cauca es uno de los departamentos más ricos y diversos de Colombia. Su capital, Cali, es reconocida mundialmente por la salsa, pero el departamento ofrece mucho más: paisajes naturales únicos, gastronomía tradicional y una cultura vibrante.</p>
+  <p class="section-intro lang-en">Valle del Cauca is one of Colombia's richest and most diverse departments. Its capital, Cali, is world-renowned for salsa music and dance, but the region offers much more: unique natural landscapes, traditional cuisine, and vibrant culture.</p>
+
+  <div class="grid-3">
+    <a href="lugares.html" class="card reveal">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800" alt="Farallones de Cali" class="card-img" loading="lazy">
+        <span class="card-badge lang-es">Lugares</span><span class="card-badge lang-en">Places</span>
+      </div>
+      <div class="card-body">
+        <h3 class="lang-es">Lugares Turísticos</h3>
+        <h3 class="lang-en">Tourist Attractions</h3>
+        <p class="lang-es">Desde los imponentes Farallones hasta el Cristo Rey, el Valle del Cauca ofrece destinos naturales e históricos para todos los gustos.</p>
+        <p class="lang-en">From the imposing Farallones to Cristo Rey, Valle del Cauca offers natural and historical destinations for all tastes.</p>
+        <span class="card-link lang-es">Ver lugares <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        <span class="card-link lang-en">See places <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </div>
+    </a>
+
+    <a href="gastronomia.html" class="card reveal">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=800" alt="Gastronomía valluna" class="card-img" loading="lazy">
+        <span class="card-badge lang-es">Gastronomía</span><span class="card-badge lang-en">Food</span>
+      </div>
+      <div class="card-body">
+        <h3 class="lang-es">Gastronomía Valluna</h3>
+        <h3 class="lang-en">Valluno Cuisine</h3>
+        <p class="lang-es">El sancocho valluno, las empanadas y el cholado son solo el comienzo de una tradición culinaria rica y auténtica que define la identidad del departamento.</p>
+        <p class="lang-en">Sancocho valluno, empanadas and cholado are just the beginning of a rich and authentic culinary tradition that defines the region's identity.</p>
+        <span class="card-link lang-es">Ver gastronomía <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        <span class="card-link lang-en">See food <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </div>
+    </a>
+
+    <a href="cultura.html" class="card reveal">
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?w=800" alt="Feria de Cali" class="card-img" loading="lazy">
+        <span class="card-badge lang-es">Cultura</span><span class="card-badge lang-en">Culture</span>
+      </div>
+      <div class="card-body">
+        <h3 class="lang-es">Cultura y Tradición</h3>
+        <h3 class="lang-en">Culture & Tradition</h3>
+        <p class="lang-es">La Feria de Cali, la salsa caleña y las artesanías del Valle representan una identidad cultural única que se celebra con orgullo cada año.</p>
+        <p class="lang-en">The Cali Fair, caleña salsa and Valle crafts represent a unique cultural identity that is celebrated with pride every year.</p>
+        <span class="card-link lang-es">Ver cultura <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        <span class="card-link lang-en">See culture <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </div>
+    </a>
+  </div>
+</div>
+
+<!-- ABOUT SECTION -->
+<div class="section-alt">
+<div class="section reveal">
+  <div class="section-label">
+    <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+    <span class="lang-es">¿Por qué visitar?</span><span class="lang-en">Why visit?</span>
+  </div>
+  <h2 class="lang-es">El Valle te espera</h2>
+  <h2 class="lang-en">Valle awaits you</h2>
+  <div class="info-grid">
+    <div class="info-box">
+      <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      <h4 class="lang-es">Naturaleza protegida</h4>
+      <h4 class="lang-en">Protected nature</h4>
+      <p class="lang-es">Más de 2.000 especies de fauna y flora en el Parque Nacional Farallones.</p>
+      <p class="lang-en">Over 2,000 species of fauna and flora in Farallones National Park.</p>
+    </div>
+    <div class="info-box">
+      <svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      <h4 class="lang-es">Capital de la salsa</h4>
+      <h4 class="lang-en">Salsa capital</h4>
+      <p class="lang-es">Cali es reconocida mundialmente como la capital mundial de la salsa.</p>
+      <p class="lang-en">Cali is world-recognized as the global capital of salsa dancing.</p>
+    </div>
+    <div class="info-box">
+      <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/></svg>
+      <h4 class="lang-es">Gastronomía única</h4>
+      <h4 class="lang-en">Unique gastronomy</h4>
+      <p class="lang-es">Platos tradicionales que mezclan sabores indígenas, africanos y europeos.</p>
+      <p class="lang-en">Traditional dishes blending indigenous, African and European flavors.</p>
+    </div>
+    <div class="info-box">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      <h4 class="lang-es">Todo el año</h4>
+      <h4 class="lang-en">Year-round</h4>
+      <p class="lang-es">Clima cálido y agradable durante todo el año facilita el turismo en cualquier época.</p>
+      <p class="lang-en">Warm pleasant weather year-round makes tourism easy in any season.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- CITATION -->
+<div class="section">
+  <div class="citation-box reveal">
+    <h4>Fuentes / Sources</h4>
+    <p>OpenAI. (2025). <em>ChatGPT</em> (versión GPT-4o) [Modelo de lenguaje de gran tamaño]. Algunos textos descriptivos de esta página fueron generados con asistencia de inteligencia artificial y revisados por el autor. https://chat.openai.com</p>
+    <p>Gobernación del Valle del Cauca. (2024). <em>Valle del Cauca, tierra de paz y progreso.</em> https://www.valledelcauca.gov.co</p>
+    <p>Wikimedia Commons. (2024). <em>Imágenes de dominio público.</em> https://commons.wikimedia.org</p>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo">Explora Valle</div>
+      <p class="lang-es">Guía turística digital del Valle del Cauca, Colombia. Descubre sus lugares, sabores y tradiciones.</p>
+      <p class="lang-en">Digital tourism guide for Valle del Cauca, Colombia. Discover its places, flavors and traditions.</p>
+    </div>
+    <div class="footer-col">
+      <h5 class="lang-es">Lugares</h5><h5 class="lang-en">Places</h5>
+      <a href="lugares.html" class="lang-es">Descripción general</a>
+      <a href="lugares.html" class="lang-en">Overview</a>
+      <a href="naturaleza.html" class="lang-es">Naturaleza</a>
+      <a href="naturaleza.html" class="lang-en">Nature</a>
+      <a href="historicos.html" class="lang-es">Sitios históricos</a>
+      <a href="historicos.html" class="lang-en">Historic sites</a>
+    </div>
+    <div class="footer-col">
+      <h5 class="lang-es">Gastronomía</h5><h5 class="lang-en">Food</h5>
+      <a href="gastronomia.html" class="lang-es">Descripción general</a>
+      <a href="gastronomia.html" class="lang-en">Overview</a>
+      <a href="comida-tipica.html" class="lang-es">Comida típica</a>
+      <a href="comida-tipica.html" class="lang-en">Traditional food</a>
+      <a href="restaurantes.html" class="lang-es">Restaurantes</a>
+      <a href="restaurantes.html" class="lang-en">Restaurants</a>
+    </div>
+    <div class="footer-col">
+      <h5 class="lang-es">Cultura</h5><h5 class="lang-en">Culture</h5>
+      <a href="cultura.html" class="lang-es">Descripción general</a>
+      <a href="cultura.html" class="lang-en">Overview</a>
+      <a href="salsa.html">Salsa</a>
+      <a href="tradiciones.html" class="lang-es">Tradiciones</a>
+      <a href="tradiciones.html" class="lang-en">Traditions</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Jeremy Alejandro Balanta Corrales — UNAD</p>
+    <p class="lang-es">Proyecto multimedia · Valle del Cauca, Colombia</p>
+    <p class="lang-en">Multimedia project · Valle del Cauca, Colombia</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

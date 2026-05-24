@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comida Típica — Explora Valle del Cauca</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
+<nav>
+  <a href="index.html" class="nav-logo">Explora Valle</a>
+  <ul class="nav-menu" id="nav-menu">
+    <li><a href="index.html"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="lang-es">Inicio</span><span class="lang-en">Home</span></a></li>
+    <li><a href="lugares.html"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="lang-es">Lugares</span><span class="lang-en">Places</span></a></li>
+    <li><a href="gastronomia.html" class="active"><svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg><span class="lang-es">Gastronomía</span><span class="lang-en">Food</span></a></li>
+    <li><a href="cultura.html"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span class="lang-es">Cultura</span><span class="lang-en">Culture</span></a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-btn" id="lang-btn" onclick="toggleLang()" style="font-size:12px;font-weight:700;font-family:var(--font-body)">EN</button>
+    <button class="nav-btn" id="theme-btn" onclick="toggleTheme()"></button>
+    <button class="nav-btn nav-hamburger" onclick="toggleMenu()"><svg viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  </div>
+</nav>
+<div class="page-header">
+  <div class="breadcrumb">
+    <a href="index.html" class="lang-es">Inicio</a><a href="index.html" class="lang-en">Home</a>
+    <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    <a href="gastronomia.html" class="lang-es">Gastronomía</a><a href="gastronomia.html" class="lang-en">Food</a>
+    <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    <span class="lang-es">Comida Típica</span><span class="lang-en">Typical Food</span>
+  </div>
+  <h1 class="lang-es">Comida <em>Típica</em></h1>
+  <h1 class="lang-en"><em>Typical</em> Food</h1>
+  <p class="lang-es">Los platos tradicionales del Valle del Cauca son el resultado de siglos de mestizaje cultural. Cada receta es un legado vivo que se prepara con amor en hogares, fondas y mercados de toda la región.</p>
+  <p class="lang-en">Valle del Cauca's traditional dishes are the result of centuries of cultural blending. Each recipe is a living legacy prepared with love in homes, fondas and markets throughout the region.</p>
+</div>
+<div class="subsection-nav">
+  <a href="gastronomia.html"><svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/></svg><span class="lang-es">General</span><span class="lang-en">Overview</span></a>
+  <a href="comida-tipica.html" class="active"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg><span class="lang-es">Comida Típica</span><span class="lang-en">Typical Food</span></a>
+  <a href="restaurantes.html"><svg viewBox="0 0 24 24"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg><span class="lang-es">Restaurantes</span><span class="lang-en">Restaurants</span></a>
+</div>
+<article class="article">
+  <h2 class="lang-es">Sancocho Valluno</h2><h2 class="lang-en">Valluno Sancocho</h2>
+  <p class="lang-es">El sancocho valluno es, sin duda alguna, el plato más representativo de la gastronomía del Valle del Cauca. Esta contundente sopa se prepara con gallina criolla criada en campo abierto, yuca, plátano verde, mazorca tierna, papa criolla y un sofrito aromático de cebolla larga, ajo, cilantro y guiso valluno. La clave del sabor está en la cocción lenta a fuego bajo, que puede durar entre dos y tres horas, permitiendo que todos los ingredientes liberen sus jugos y aromas en el caldo.</p>
+  <p class="en lang-en">Valluno sancocho is undoubtedly the most representative dish of Valle del Cauca gastronomy. This hearty soup is made with free-range creole hen, yuca, green plantain, tender corn, criolla potato and an aromatic sofrito of green onion, garlic, cilantro and Valluno seasoning. The key to its flavor lies in slow cooking over low heat, which can last two to three hours, allowing all ingredients to release their juices and aromas into the broth.</p>
+  <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=1024" alt="Sancocho Valluno" loading="lazy">
+  <p class="img-caption lang-es">Sancocho de gallina, el plato más emblemático del Valle — Fuente: Wikimedia Commons</p>
+  <p class="img-caption lang-en">Chicken sancocho, Valle's most emblematic dish — Source: Wikimedia Commons</p>
+  <p class="lang-es">Tradicionalmente se sirve con arroz blanco, aguacate maduro, ají casero y agua de panela fría. En las fondas y restaurantes populares de Cali, el sancocho dominical es una institución social: las familias se reúnen alrededor de este plato cada domingo para compartir tiempo y sabor. Existen variaciones del sancocho que incluyen pescado del Pacífico o cerdo, pero la versión de gallina sigue siendo la más apreciada.</p>
+  <p class="en lang-en">It is traditionally served with white rice, ripe avocado, homemade hot sauce and cold panela water. In Cali's popular fondas and restaurants, Sunday sancocho is a social institution: families gather around this dish every Sunday to share time and flavor. There are sancocho variations that include Pacific fish or pork, but the hen version remains the most appreciated.</p>
+
+  <h2 class="lang-es">Empanadas Vallunas</h2><h2 class="lang-en">Valluno Empanadas</h2>
+  <p class="lang-es">Las empanadas vallunas son pequeñas piezas de masa de maíz rellenas de papa amarilla y carne molida sazonada, fritas en aceite bien caliente hasta lograr una corteza dorada y crujiente. Su tamaño bocado las convierte en el snack perfecto para cualquier hora del día. Se consumen principalmente en esquinas, mercados y fondas populares, acompañadas invariablemente del tradicional ají de maní: una salsa espesa y picante elaborada con maní tostado, hogao y ají.</p>
+  <p class="en lang-en">Valluno empanadas are small pieces of corn dough filled with yellow potato and seasoned ground meat, fried in very hot oil until achieving a golden, crispy crust. Their bite-size makes them the perfect snack for any time of day. They are consumed mainly on street corners, markets and popular fondas, invariably accompanied by traditional peanut sauce: a thick, spicy sauce made with toasted peanuts, hogao and hot pepper.</p>
+  <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=1024" alt="Empanadas Vallunas" loading="lazy">
+  <p class="img-caption lang-es">Empanadas colombianas fritas — Fuente: Wikimedia Commons</p>
+  <p class="img-caption lang-en">Colombian fried empanadas — Source: Wikimedia Commons</p>
+
+  <h2 class="lang-es">Cholado Caleño</h2><h2 class="lang-en">Caleño Cholado</h2>
+  <p class="lang-es">El cholado es el postre callejero más icónico de Cali y uno de los refrescos más populares de toda Colombia. Se prepara con una base de hielo raspado finamente que se baña con generosas cantidades de jugos naturales de frutas tropicales como el mango, la mora, el maracuyá, la guanábana y la piña. Sobre el hielo se colocan frutas frescas picadas y se remata con leche condensada, crema de leche y en algunas versiones, una cucharada de caballito (helado de crema). El resultado es una explosión de colores, texturas y sabores dulces y ácidos que resulta irresistible bajo el calor caleño.</p>
+  <p class="en lang-en">Cholado is Cali's most iconic street dessert and one of the most popular refreshments throughout Colombia. It is made with a base of finely shaved ice bathed with generous amounts of natural tropical fruit juices such as mango, blackberry, passion fruit, soursop and pineapple. Fresh cut fruits are placed on the ice and topped with condensed milk, cream and in some versions, a spoonful of ice cream. The result is an explosion of colors, textures and sweet-sour flavors that is irresistible under the Cali heat.</p>
+  <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=800" alt="Cholado Caleño" loading="lazy">
+  <p class="img-caption lang-es">Cholado de frutas, el refresco más caleño — Fuente: Wikimedia Commons</p>
+  <p class="img-caption lang-en">Fruit cholado, the most Caleño refreshment — Source: Wikimedia Commons</p>
+
+  <h2 class="lang-es">Otros platos típicos</h2><h2 class="lang-en">Other typical dishes</h2>
+  <div class="info-grid">
+    <div class="info-box"><svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/></svg>
+      <h4 class="lang-es">Lulada</h4><h4 class="lang-en">Lulada</h4>
+      <p class="lang-es">Bebida refrescante de lulo machacado con agua, azúcar y hielo. Sabor ácido y tropical único del Valle.</p>
+      <p class="lang-en">Refreshing drink of crushed lulo with water, sugar and ice. Unique acidic and tropical flavor of Valle.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg>
+      <h4 class="lang-es">Pandebono</h4><h4 class="lang-en">Pandebono</h4>
+      <p class="lang-es">Pan de queso costeño y almidón de yuca, redondo y esponjoso. El desayuno típico valluno por excelencia.</p>
+      <p class="lang-en">Coastal cheese and yuca starch bread, round and fluffy. The quintessential Valluno typical breakfast.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg>
+      <h4 class="lang-es">Manjarblanco</h4><h4 class="lang-en">Manjarblanco</h4>
+      <p class="lang-es">Dulce cremoso de leche y azúcar de caña, parecido al arequipe. Orgullo de la industria azucarera valluna.</p>
+      <p class="lang-en">Creamy milk and cane sugar sweet, similar to arequipe. Pride of Valle's sugar industry.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <h4 class="lang-es">Champús</h4><h4 class="lang-en">Champús</h4>
+      <p class="lang-es">Bebida tradicional de maíz, lulo y panela, servida fría. Parte de la herencia indígena y africana de la región.</p>
+      <p class="lang-en">Traditional drink of corn, lulo and panela, served cold. Part of the region's indigenous and African heritage.</p>
+    </div>
+  </div>
+  <div class="citation-box">
+    <h4>Fuentes / Sources</h4>
+    <p>OpenAI. (2025). <em>ChatGPT</em> (GPT-4o) [Large language model]. Texto generado con asistencia de IA y revisado por el autor. https://chat.openai.com</p>
+    <p>Ministerio de Cultura de Colombia. (2024). <em>Patrimonio culinario del Valle del Cauca.</em> https://www.mincultura.gov.co</p>
+    <p>Wikimedia Commons. (2024). <em>Imágenes de dominio público.</em> https://commons.wikimedia.org</p>
+  </div>
+</article>
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><div class="logo">Explora Valle</div><p class="lang-es">Guía turística digital del Valle del Cauca.</p><p class="lang-en">Digital tourism guide for Valle del Cauca.</p></div>
+    <div class="footer-col"><h5 class="lang-es">Lugares</h5><h5 class="lang-en">Places</h5><a href="lugares.html" class="lang-es">General</a><a href="lugares.html" class="lang-en">Overview</a><a href="naturaleza.html" class="lang-es">Naturaleza</a><a href="naturaleza.html" class="lang-en">Nature</a><a href="historicos.html" class="lang-es">Históricos</a><a href="historicos.html" class="lang-en">Historic</a></div>
+    <div class="footer-col"><h5 class="lang-es">Gastronomía</h5><h5 class="lang-en">Food</h5><a href="gastronomia.html" class="lang-es">General</a><a href="gastronomia.html" class="lang-en">Overview</a><a href="comida-tipica.html" class="lang-es">Comida típica</a><a href="comida-tipica.html" class="lang-en">Typical food</a><a href="restaurantes.html" class="lang-es">Restaurantes</a><a href="restaurantes.html" class="lang-en">Restaurants</a></div>
+    <div class="footer-col"><h5 class="lang-es">Cultura</h5><h5 class="lang-en">Culture</h5><a href="cultura.html" class="lang-es">General</a><a href="cultura.html" class="lang-en">Overview</a><a href="salsa.html">Salsa</a><a href="tradiciones.html" class="lang-es">Tradiciones</a><a href="tradiciones.html" class="lang-en">Traditions</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 Jeremy Alejandro Balanta Corrales — UNAD</p><p class="lang-es">Proyecto multimedia · Valle del Cauca</p><p class="lang-en">Multimedia project · Valle del Cauca</p></div>
+</footer>
+<script src="main.js"></script>
+</body></html>

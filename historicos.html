@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sitios Históricos — Lugares — Explora Valle del Cauca</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
+<nav>
+  <a href="index.html" class="nav-logo">Explora Valle</a>
+  <ul class="nav-menu" id="nav-menu">
+    <li><a href="index.html"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="lang-es">Inicio</span><span class="lang-en">Home</span></a></li>
+    <li><a href="lugares.html" class="active"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="lang-es">Lugares</span><span class="lang-en">Places</span></a></li>
+    <li><a href="gastronomia.html"><svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg><span class="lang-es">Gastronomía</span><span class="lang-en">Food</span></a></li>
+    <li><a href="cultura.html"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span class="lang-es">Cultura</span><span class="lang-en">Culture</span></a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-btn" id="lang-btn" onclick="toggleLang()" style="font-size:12px;font-weight:700;font-family:var(--font-body)">EN</button>
+    <button class="nav-btn" id="theme-btn" onclick="toggleTheme()"></button>
+    <button class="nav-btn nav-hamburger" onclick="toggleMenu()"><svg viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  </div>
+</nav>
+<div class="page-header">
+  <div class="breadcrumb">
+    <a href="index.html" class="lang-es">Inicio</a><a href="index.html" class="lang-en">Home</a>
+    <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    <a href="lugares.html" class="lang-es">Lugares</a><a href="lugares.html" class="lang-en">Places</a>
+    <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    <span class="lang-es">Sitios Históricos</span><span class="lang-en">Historic Sites</span>
+  </div>
+  <h1 class="lang-es">Sitios <em>Históricos</em></h1>
+  <h1 class="lang-en"><em>Historic</em> Sites</h1>
+  <p class="lang-es">El centro histórico de Cali y sus alrededores guardan siglos de historia colonial, republicana y moderna. Cada edificio, plaza y monumento narra la evolución de una ciudad vibrante.</p>
+  <p class="lang-en">Cali's historic center and its surroundings hold centuries of colonial, republican and modern history. Every building, square and monument narrates the evolution of a vibrant city.</p>
+</div>
+<div class="subsection-nav">
+  <a href="lugares.html"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="lang-es">General</span><span class="lang-en">Overview</span></a>
+  <a href="naturaleza.html"><svg viewBox="0 0 24 24"><path d="M3 18l3-6 3 3 3-6 3 6h3"/><path d="M21 21H3"/></svg><span class="lang-es">Naturaleza</span><span class="lang-en">Nature</span></a>
+  <a href="historicos.html" class="active"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><span class="lang-es">Sitios Históricos</span><span class="lang-en">Historic Sites</span></a>
+</div>
+<article class="article">
+  <h2 class="lang-es">La Iglesia de La Ermita</h2>
+  <h2 class="lang-en">La Ermita Church</h2>
+  <p class="lang-es">Construida entre 1930 y 1942, la Iglesia de La Ermita es uno de los monumentos más emblemáticos de Cali y todo el Valle del Cauca. Su estilo neogótico con elementos mudéjares la distingue de cualquier otra construcción religiosa del país. La fachada de mármol blanco y sus torres gemelas de 42 metros se reflejan majestuosamente en las aguas del río Cali, creando una de las postales más fotografiadas de la ciudad.</p>
+  <p class="en lang-en">Built between 1930 and 1942, La Ermita Church is one of the most emblematic monuments of Cali and all of Valle del Cauca. Its neo-Gothic style with Mudéjar elements distinguishes it from any other religious construction in the country. The white marble facade and its twin 42-meter towers majestically reflect in the waters of the Cali River, creating one of the city's most photographed postcards.</p>
+  <img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=800" alt="Iglesia La Ermita Cali" loading="lazy">
+  <p class="img-caption lang-es">Iglesia de La Ermita, símbolo arquitectónico de Cali — Fuente: Wikimedia Commons</p>
+  <p class="img-caption lang-en">La Ermita Church, architectural symbol of Cali — Source: Wikimedia Commons</p>
+  <p class="lang-es">El interior de la iglesia conserva vitrales de importación francesa que datan de la construcción original, así como esculturas y retablos de gran valor artístico. La iglesia fue declarada Monumento Nacional de Colombia en 1982, reconocimiento que garantiza su preservación para las generaciones futuras. Hoy en día, además de sus funciones religiosas, la iglesia es sede de conciertos de música clásica y actos culturales que la mantienen viva en el corazón de los caleños.</p>
+  <p class="en lang-en">The church's interior preserves French imported stained glass windows dating from the original construction, as well as sculptures and altarpieces of great artistic value. The church was declared a National Monument of Colombia in 1982, a recognition that guarantees its preservation for future generations. Today, in addition to its religious functions, the church hosts classical music concerts and cultural events that keep it alive in the hearts of Cali's residents.</p>
+
+  <h2 class="lang-es">Plaza de Caicedo</h2>
+  <h2 class="lang-en">Caicedo Square</h2>
+  <p class="lang-es">La Plaza de Caicedo es el corazón histórico, social y político de Santiago de Cali. Fundada durante la época colonial, esta plaza ha sido testigo de los momentos más importantes de la historia regional: desde la proclamación de la independencia hasta los grandes eventos culturales contemporáneos. En su centro se eleva la estatua del prócer caleño Joaquín de Caicedo y Cuero, quien lideró el proceso independentista de la región.</p>
+  <p class="en lang-en">Caicedo Square is the historic, social and political heart of Santiago de Cali. Founded during the colonial period, this square has witnessed the most important moments in regional history: from the proclamation of independence to contemporary cultural events. At its center rises the statue of Cali's founding father Joaquín de Caicedo y Cuero, who led the region's independence movement.</p>
+  <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1024" alt="Plaza de Caicedo Cali" loading="lazy">
+  <p class="img-caption lang-es">Plaza de Caicedo, corazón histórico de Cali — Fuente: Wikimedia Commons</p>
+  <p class="img-caption lang-en">Caicedo Square, historic heart of Cali — Source: Wikimedia Commons</p>
+  <p class="lang-es">Rodeada por edificios de gran valor arquitectónico como la Catedral Metropolitana, la Gobernación del Valle y el Palacio Municipal, la plaza ofrece un recorrido visual por diferentes épocas de la arquitectura colombiana. Los amplios jardines y palmas reales que adornan la plaza la convierten en un lugar agradable para el descanso y la contemplación en pleno centro de la ciudad.</p>
+  <p class="en lang-en">Surrounded by buildings of great architectural value such as the Metropolitan Cathedral, the Valle Governor's Palace and the Municipal Palace, the square offers a visual journey through different eras of Colombian architecture. The spacious gardens and royal palms adorning the square make it a pleasant place for rest and contemplation in the heart of the city.</p>
+
+  <h2 class="lang-es">Cristo Rey</h2>
+  <h2 class="lang-en">Cristo Rey Monument</h2>
+  <p class="lang-es">El monumento a Cristo Rey se erige sobre el cerro de los Cristales, a 1.470 metros sobre el nivel del mar, ofreciendo una vista panorámica de 360 grados sobre toda la ciudad de Cali y el Valle del Cauca. Inaugurado el 30 de octubre de 1953, este coloso de 26 metros de altura fue construido para celebrar los 50 años de la separación de Panamá y como símbolo de paz en Colombia. La figura de Cristo con los brazos extendidos se ha convertido en el símbolo más reconocible de Cali en el mundo.</p>
+  <p class="en lang-en">The Cristo Rey monument stands on the Cristales hill, at 1,470 meters above sea level, offering a 360-degree panoramic view over all of Cali and Valle del Cauca. Inaugurated on October 30, 1953, this 26-meter colossus was built to celebrate 50 years since Panama's separation and as a symbol of peace in Colombia. The figure of Christ with outstretched arms has become Cali's most recognizable symbol in the world.</p>
+  <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800" alt="Cristo Rey Cali" loading="lazy">
+  <p class="img-caption lang-es">Cristo Rey, símbolo de Cali sobre los cerros — Fuente: Wikimedia Commons</p>
+  <p class="img-caption lang-en">Cristo Rey, Cali's symbol above the hills — Source: Wikimedia Commons</p>
+
+  <div class="info-grid">
+    <div class="info-box"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      <h4 class="lang-es">Horario visitas</h4><h4 class="lang-en">Visiting hours</h4>
+      <p class="lang-es">Todos los días: 8:00 am – 6:00 pm. Acceso libre.</p>
+      <p class="lang-en">Every day: 8:00 am – 6:00 pm. Free access.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <h4 class="lang-es">Ubicación</h4><h4 class="lang-en">Location</h4>
+      <p class="lang-es">Cerro de los Cristales, Cali. A 20 min del centro en vehículo.</p>
+      <p class="lang-en">Cristales Hill, Cali. 20 minutes from downtown by vehicle.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+      <h4 class="lang-es">Museo La Tertulia</h4><h4 class="lang-en">La Tertulia Museum</h4>
+      <p class="lang-es">Arte moderno colombiano y latinoamericano. Mar–dom 10am–6pm.</p>
+      <p class="lang-en">Colombian and Latin American modern art. Tue–Sun 10am–6pm.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <h4 class="lang-es">Barrio San Antonio</h4><h4 class="lang-en">San Antonio District</h4>
+      <p class="lang-es">El barrio colonial más pintoresco de Cali, con casas del siglo XVIII y vida bohemia.</p>
+      <p class="lang-en">Cali's most picturesque colonial neighborhood, with 18th-century houses and bohemian life.</p>
+    </div>
+  </div>
+  <div class="citation-box">
+    <h4>Fuentes / Sources</h4>
+    <p>OpenAI. (2025). <em>ChatGPT</em> (GPT-4o) [Large language model]. Texto generado con asistencia de IA y revisado por el autor. https://chat.openai.com</p>
+    <p>Alcaldía de Santiago de Cali. (2024). <em>Patrimonio histórico y cultural de Cali.</em> https://www.cali.gov.co</p>
+    <p>Instituto Nacional de Vías - INVIAS. (2024). <em>Monumentos nacionales de Colombia.</em></p>
+  </div>
+</article>
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><div class="logo">Explora Valle</div><p class="lang-es">Guía turística digital del Valle del Cauca.</p><p class="lang-en">Digital tourism guide for Valle del Cauca.</p></div>
+    <div class="footer-col"><h5 class="lang-es">Lugares</h5><h5 class="lang-en">Places</h5><a href="lugares.html" class="lang-es">General</a><a href="lugares.html" class="lang-en">Overview</a><a href="naturaleza.html" class="lang-es">Naturaleza</a><a href="naturaleza.html" class="lang-en">Nature</a><a href="historicos.html" class="lang-es">Históricos</a><a href="historicos.html" class="lang-en">Historic</a></div>
+    <div class="footer-col"><h5 class="lang-es">Gastronomía</h5><h5 class="lang-en">Food</h5><a href="gastronomia.html" class="lang-es">General</a><a href="gastronomia.html" class="lang-en">Overview</a><a href="comida-tipica.html" class="lang-es">Comida típica</a><a href="comida-tipica.html" class="lang-en">Typical food</a><a href="restaurantes.html" class="lang-es">Restaurantes</a><a href="restaurantes.html" class="lang-en">Restaurants</a></div>
+    <div class="footer-col"><h5 class="lang-es">Cultura</h5><h5 class="lang-en">Culture</h5><a href="cultura.html" class="lang-es">General</a><a href="cultura.html" class="lang-en">Overview</a><a href="salsa.html">Salsa</a><a href="tradiciones.html" class="lang-es">Tradiciones</a><a href="tradiciones.html" class="lang-en">Traditions</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 Jeremy Alejandro Balanta Corrales — UNAD</p><p class="lang-es">Proyecto multimedia · Valle del Cauca</p><p class="lang-en">Multimedia project · Valle del Cauca</p></div>
+</footer>
+<script src="main.js"></script>
+</body></html>

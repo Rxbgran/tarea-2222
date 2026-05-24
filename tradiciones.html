@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tradiciones — Explora Valle del Cauca</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
+<nav>
+  <a href="index.html" class="nav-logo">Explora Valle</a>
+  <ul class="nav-menu" id="nav-menu">
+    <li><a href="index.html"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="lang-es">Inicio</span><span class="lang-en">Home</span></a></li>
+    <li><a href="lugares.html"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="lang-es">Lugares</span><span class="lang-en">Places</span></a></li>
+    <li><a href="gastronomia.html"><svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg><span class="lang-es">Gastronomía</span><span class="lang-en">Food</span></a></li>
+    <li><a href="cultura.html" class="active"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span class="lang-es">Cultura</span><span class="lang-en">Culture</span></a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-btn" id="lang-btn" onclick="toggleLang()" style="font-size:12px;font-weight:700;font-family:var(--font-body)">EN</button>
+    <button class="nav-btn" id="theme-btn" onclick="toggleTheme()"></button>
+    <button class="nav-btn nav-hamburger" onclick="toggleMenu()"><svg viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  </div>
+</nav>
+<div class="page-header">
+  <div class="breadcrumb">
+    <a href="index.html" class="lang-es">Inicio</a><a href="index.html" class="lang-en">Home</a>
+    <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    <a href="cultura.html" class="lang-es">Cultura</a><a href="cultura.html" class="lang-en">Culture</a>
+    <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    <span class="lang-es">Tradiciones</span><span class="lang-en">Traditions</span>
+  </div>
+  <h1 class="lang-es">Artesanías y <em>Tradiciones</em></h1>
+  <h1 class="lang-en">Crafts and <em>Traditions</em></h1>
+  <p class="lang-es">Las tradiciones artesanales del Valle del Cauca son un legado vivo de la herencia indígena, africana y española que dan forma a la identidad de sus habitantes.</p>
+  <p class="lang-en">Valle del Cauca's artisan traditions are a living legacy of indigenous, African and Spanish heritage that shape the identity of its inhabitants.</p>
+</div>
+<div class="subsection-nav">
+  <a href="cultura.html"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span class="lang-es">General</span><span class="lang-en">Overview</span></a>
+  <a href="salsa.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/></svg><span>Salsa</span></a>
+  <a href="tradiciones.html" class="active"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg><span class="lang-es">Tradiciones</span><span class="lang-en">Traditions</span></a>
+</div>
+<article class="article">
+  <h2 class="lang-es">Las artesanías del Valle del Cauca</h2><h2 class="lang-en">Valle del Cauca crafts</h2>
+  <p class="lang-es">Las artesanías del Valle del Cauca son mucho más que productos decorativos: son documentos vivos de la historia y la identidad de la región. Cada pieza, ya sea un tejido en telar, una vasija de barro cocido o una talla en madera, lleva impresa la memoria de comunidades indígenas como los Nasa, los Zenú y los Quimbaya, así como la herencia estética de los pueblos afrodescendientes que habitan el Pacífico vallecaucano.</p>
+  <p class="en lang-en">Valle del Cauca crafts are much more than decorative products: they are living documents of the region's history and identity. Each piece, whether a loom weaving, a fired clay vessel or a wood carving, carries the memory of indigenous communities such as the Nasa, Zenú and Quimbaya, as well as the aesthetic heritage of Afro-descendant peoples inhabiting the Valle del Cauca Pacific coast.</p>
+  <div class="info-grid">
+    <div class="info-box"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
+      <h4 class="lang-es">Tejidos en telar</h4><h4 class="lang-en">Loom weaving</h4>
+      <p class="lang-es">Mantas, ruanas y tapices con patrones geométricos heredados de las comunidades indígenas Nasa del norte del Cauca.</p>
+      <p class="lang-en">Blankets, ruanas and tapestries with geometric patterns inherited from the Nasa indigenous communities of northern Cauca.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/></svg>
+      <h4 class="lang-es">Cestería en palma</h4><h4 class="lang-en">Palm basketry</h4>
+      <p class="lang-es">Canastos y sombreros tejidos con palma de iraca, una tradición viva en municipios como Santuario y Riosucio.</p>
+      <p class="lang-en">Baskets and hats woven with iraca palm, a living tradition in municipalities like Santuario and Riosucio.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+      <h4 class="lang-es">Cerámica y barro</h4><h4 class="lang-en">Ceramics and clay</h4>
+      <p class="lang-es">Ollas, múcuras y figuras de barro cocido con diseños precolombinos en Roldanillo y La Victoria.</p>
+      <p class="lang-en">Clay pots, múcuras and fired clay figures with pre-Columbian designs in Roldanillo and La Victoria.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+      <h4 class="lang-es">Talla en madera</h4><h4 class="lang-en">Wood carving</h4>
+      <p class="lang-es">Esculturas y máscaras talladas en maderas nativas por maestros artesanos del Pacífico vallecaucano.</p>
+      <p class="lang-en">Sculptures and masks carved in native woods by master craftsmen from the Valle del Cauca Pacific coast.</p>
+    </div>
+  </div>
+  <h2 class="lang-es">Festividades y tradiciones populares</h2><h2 class="lang-en">Festivities and popular traditions</h2>
+  <p class="lang-es">Más allá de la Feria de Cali, el Valle del Cauca es un departamento lleno de festividades locales que mantienen vivas las tradiciones de cada municipio. El Festival de Música del Pacífico Petronio Álvarez, celebrado cada agosto en Cali, es el evento más importante de la música y cultura afropacífica de Colombia y uno de los más relevantes de América Latina. Durante cinco días, miles de personas se reúnen para disfrutar de marimba, chirimía, juga y otros ritmos del litoral Pacífico.</p>
+  <p class="en lang-en">Beyond the Cali Fair, Valle del Cauca is a department full of local festivities that keep the traditions of each municipality alive. The Petronio Álvarez Pacific Music Festival, held each August in Cali, is the most important Afro-Pacific music and culture event in Colombia and one of the most relevant in Latin America. For five days, thousands of people gather to enjoy marimba, chirimía, juga and other Pacific coastal rhythms.</p>
+  <blockquote>
+    <span class="lang-es">"El Petronio Álvarez es donde el Pacífico llega a Cali. Es una semana de magia, color y música ancestral que nos recuerda quiénes somos." — Artista afrocolombiana, Festival 2024</span>
+    <span class="lang-en">"The Petronio Álvarez is where the Pacific comes to Cali. It is a week of magic, color and ancestral music that reminds us who we are." — Afro-Colombian artist, Festival 2024</span>
+  </blockquote>
+  <h2 class="lang-es">Dónde comprar artesanías auténticas</h2><h2 class="lang-en">Where to buy authentic crafts</h2>
+  <div class="info-grid">
+    <div class="info-box"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <h4 class="lang-es">Centro Artesanal El Palacio</h4><h4 class="lang-en">El Palacio Craft Center</h4>
+      <p class="lang-es">Carrera 9 con Calle 12, Cali. Más de 80 artesanos con productos directos del productor al comprador.</p>
+      <p class="lang-en">Carrera 9 at Calle 12, Cali. Over 80 craftspeople with products direct from producer to buyer.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+      <h4 class="lang-es">Barrio San Antonio</h4><h4 class="lang-en">San Antonio District</h4>
+      <p class="lang-es">El barrio bohemio de Cali concentra galerías y tiendas de artesanías de alta calidad y diseñadores locales.</p>
+      <p class="lang-en">Cali's bohemian neighborhood concentrates galleries and high-quality craft shops and local designers.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      <h4 class="lang-es">Festival Petronio Álvarez</h4><h4 class="lang-en">Petronio Álvarez Festival</h4>
+      <p class="lang-es">Agosto en Cali. La mejor oportunidad para adquirir artesanías afropacíficas directamente de los creadores.</p>
+      <p class="lang-en">August in Cali. The best opportunity to acquire Afro-Pacific crafts directly from the creators.</p>
+    </div>
+    <div class="info-box"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <h4 class="lang-es">Mercado Galería</h4><h4 class="lang-en">Galería Market</h4>
+      <p class="lang-es">Artesanías populares, canastos, tejidos y productos de la región a precios asequibles en el mercado central.</p>
+      <p class="lang-en">Popular crafts, baskets, textiles and regional products at affordable prices in the central market.</p>
+    </div>
+  </div>
+  <div class="citation-box">
+    <h4>Fuentes / Sources</h4>
+    <p>OpenAI. (2025). <em>ChatGPT</em> (GPT-4o) [Large language model]. Texto generado con asistencia de IA y revisado por el autor. https://chat.openai.com</p>
+    <p>Ministerio de Cultura de Colombia. (2024). <em>Patrimonio cultural inmaterial: artesanías del Valle.</em> https://www.mincultura.gov.co</p>
+    <p>Artesanías de Colombia. (2024). <em>Valle del Cauca, tradición artesanal.</em> https://www.artesaniasdecolombia.com.co</p>
+    <p>Festival Petronio Álvarez. (2024). <em>Historia del festival.</em> https://www.festivalpetronioalvarez.com</p>
+  </div>
+</article>
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><div class="logo">Explora Valle</div><p class="lang-es">Guía turística digital del Valle del Cauca.</p><p class="lang-en">Digital tourism guide for Valle del Cauca.</p></div>
+    <div class="footer-col"><h5 class="lang-es">Lugares</h5><h5 class="lang-en">Places</h5><a href="lugares.html" class="lang-es">General</a><a href="lugares.html" class="lang-en">Overview</a><a href="naturaleza.html" class="lang-es">Naturaleza</a><a href="naturaleza.html" class="lang-en">Nature</a><a href="historicos.html" class="lang-es">Históricos</a><a href="historicos.html" class="lang-en">Historic</a></div>
+    <div class="footer-col"><h5 class="lang-es">Gastronomía</h5><h5 class="lang-en">Food</h5><a href="gastronomia.html" class="lang-es">General</a><a href="gastronomia.html" class="lang-en">Overview</a><a href="comida-tipica.html" class="lang-es">Comida típica</a><a href="comida-tipica.html" class="lang-en">Typical food</a><a href="restaurantes.html" class="lang-es">Restaurantes</a><a href="restaurantes.html" class="lang-en">Restaurants</a></div>
+    <div class="footer-col"><h5 class="lang-es">Cultura</h5><h5 class="lang-en">Culture</h5><a href="cultura.html" class="lang-es">General</a><a href="cultura.html" class="lang-en">Overview</a><a href="salsa.html">Salsa</a><a href="tradiciones.html" class="lang-es">Tradiciones</a><a href="tradiciones.html" class="lang-en">Traditions</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 Jeremy Alejandro Balanta Corrales — UNAD</p><p class="lang-es">Proyecto multimedia · Valle del Cauca</p><p class="lang-en">Multimedia project · Valle del Cauca</p></div>
+</footer>
+<script src="main.js"></script>
+</body></html>
